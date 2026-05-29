@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+ldap3
+docker
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+psutil
+pyyaml
+websockets
+sse-starlette
+pyotp
+qrcode[pil]
+apscheduler
